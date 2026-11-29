@@ -1,0 +1,29 @@
+local_code,local_test_name,specimen,method,unit,test_category
+CBC001,Hemoglobin,Whole blood,Automated,g/dL,Hematology
+CBC002,Hematocrit,Whole blood,Automated,%,Hematology
+CBC003,WBC Count,Whole blood,Automated,10^9/L,Hematology
+CBC004,White Blood Cell Count,Whole blood,Automated,10^9/L,Hematology
+CBC005,Platelet Count,Whole blood,Automated,10^9/L,Hematology
+CBC006,RBC Count,Whole blood,Automated,10^12/L,Hematology
+CBC007,MCV,Whole blood,Automated,fL,Hematology
+CBC008,MCH,Whole blood,Automated,pg,Hematology
+CBC009,MCHC,Whole blood,Automated,g/dL,Hematology
+CHEM001,Creatinine,Serum,Enzymatic,mg/dL,Clinical Chemistry
+CHEM002,Blood Glucose,Serum,Hexokinase,mg/dL,Clinical Chemistry
+CHEM003,Fasting Blood Sugar,Serum,Hexokinase,mg/dL,Clinical Chemistry
+CHEM004,Random Blood Sugar,Serum,Hexokinase,mg/dL,Clinical Chemistry
+CHEM005,BUN,Serum,Enzymatic,mg/dL,Clinical Chemistry
+CHEM006,Uric Acid,Serum,Enzymatic,mg/dL,Clinical Chemistry
+CHEM007,Sodium,Serum,ISE,mmol/L,Clinical Chemistry
+CHEM008,Potassium,Serum,ISE,mmol/L,Clinical Chemistry
+CHEM009,Chloride,Serum,ISE,mmol/L,Clinical Chemistry
+LIP001,Total Cholesterol,Serum,Enzymatic,mg/dL,Lipid Profile
+LIP002,HDL Cholesterol,Serum,Enzymatic,mg/dL,Lipid Profile
+LIP003,LDL Cholesterol,Serum,Calculated,mg/dL,Lipid Profile
+LIP004,Triglycerides,Serum,Enzymatic,mg/dL,Lipid Profile
+UA001,Urine Protein,Urine,Strip,mg/dL,Urinalysis
+UA002,Urine Glucose,Urine,Strip,mg/dL,Urinalysis
+UA003,Urine pH,Urine,Strip,,Urinalysis
+COAG001,PT,Plasma,Coagulation,,Coagulation
+COAG002,INR,Plasma,Calculated,,Coagulation
+COAG003,aPTT,Plasma,Coagulation,,Coagulation
